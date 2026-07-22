@@ -1,4 +1,4 @@
-import { startIndexer } from "./services/transaction-parser.ts";
+import { startIndexer } from "./services/block-indexer.ts";
 
 console.log("Memeverse indexer starting...");
 await startIndexer();
